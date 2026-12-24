@@ -1,0 +1,2 @@
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:2rem;padding-top:2rem}.stage{order:-1;max-width:310px}.js #burger{display:block}.js header nav{display:none;position:absolute;top:calc(100% + .5rem);left:0;right:0;flex-direction:column;padding:1rem;border-radius:20px;background:var(--bg);box-shadow:var(--out)}.js header nav.open{display:flex}nav{flex-wrap:wrap}}
+@media(max-width:480px){header{gap:.5rem}header .btn{padding:.5rem .8rem}section{padding:3.5rem 0}.stage{max-width:250px}.badge{font-size:.72rem}.intro .btn,form .btn{width:100%;text-align:center}}
